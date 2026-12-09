@@ -40,6 +40,14 @@ Agent ::=
   | "The daemon"
   | "The clock"
   | "The socket"
+  | "The patrol car"
+  | "The ambulance"
+  | "The street musician"
+  | "The German commuter"
+  | "The newcomer"
+  | "The night-shift nurse"
+  | "The clerk at the ministry"
+  | "The bakery apprentice"
 ;
 
 Target ::=
@@ -63,6 +71,14 @@ Target ::=
   | "the background job"
   | "the midnight tick"
   | "the open stream"
+  | "the double-parked van"
+  | "the emergency room desk"
+  | "the tuning peg"
+  | "the late regional train"
+  | "the translated form"
+  | "the press speaker"
+  | "the neighbor on the stairs"
+  | "the sourdough starter"
 ;
 
 Miss ::=
@@ -86,6 +102,10 @@ Miss ::=
   | "try again"
   | "still searching"
   | "almost there"
+  | "wrong district"
+  | "still in committee"
+  | "flat by a quarter tone"
+  | "missing a stamp"
 ;
 
 Hit ::=
@@ -109,6 +129,10 @@ Hit ::=
   | "yes right there!"
   | "yes full circle!"
   | "yes done!"
+  | "yes siren on!"
+  | "yes in tune!"
+  | "yes approved in triplicate!"
+  | "yes right on schedule!"
 ;
 
 Mode2 ::=
@@ -136,6 +160,10 @@ Macro ::=
   | "A monsoon season"
   | "A distributed ledger"
   | "The observable universe"
+  | "A national coalition government"
+  | "A city hospital emergency wing"
+  | "A symphony orchestra in full rehearsal"
+  | "A cross-border migration story"
 ;
 
 MacroAct ::=
@@ -159,6 +187,10 @@ MacroAct ::=
   | "stretches toward infinity"
   | "spirals inward without a sound"
   | "peaks and resets on schedule"
+  | "debates a footnote until dawn"
+  | "wails through three intersections with blue lights"
+  | "builds a crescendo for forty brass players"
+  | "crosses four time zones with one suitcase"
 ;
 
 Micro ::=
@@ -182,6 +214,10 @@ Micro ::=
   | "a drop hanging from a faucet"
   | "a shadow shifting one inch"
   | "a single zero sitting alone"
+  | "a parking ticket tucked under a wiper"
+  | "a band-aid placed on a paper cut"
+  | "a guitar pick dropped inside an acoustic body"
+  | "a polite 'Entschuldigung' in a narrow aisle"
 ;
 
 Mode3 ::=
@@ -209,6 +245,10 @@ System ::=
   | "The scheduler"
   | "The parser"
   | "The checksum"
+  | "The municipal precinct"
+  | "The hospital triage board"
+  | "The touring musician"
+  | "The residency office"
 ;
 
 Action ::=
@@ -232,6 +272,10 @@ Action ::=
   | "compiles its own assumptions"
   | "verifies its own proof"
   | "iterates on its own output"
+  | "files a report on its own traffic stop"
+  | "re-checks its own blood pressure"
+  | "transposes its own chorus into minor"
+  | "translates its own bureaucracy into plain speech"
 ;
 
 Outcome ::=
@@ -255,6 +299,10 @@ Outcome ::=
   | "until the loop has nowhere left to go"
   | "until the sign flips to imaginary i"
   | "until the whole thing reduces to one"
+  | "until the precinct issues a warning to itself"
+  | "until every bed has a clipboard"
+  | "until the encore sounds like the soundcheck"
+  | "until the German rulebook agrees with the newcomer"
 ;
 
 Mode4 ::=
@@ -282,6 +330,10 @@ Thing ::=
   | "a click"
   | "a draft"
   | "a fraction"
+  | "a siren"
+  | "a chord"
+  | "a passport stamp"
+  | "a hospital slip"
 ;
 
 Space ::=
@@ -305,6 +357,10 @@ Space ::=
   | "by the door"
   | "in the wind"
   | "on the scale"
+  | "outside the police station"
+  | "down the hospital corridor"
+  | "inside the rehearsal cellar"
+  | "across the border bridge"
 ;
 
 Shift ::=
@@ -328,6 +384,10 @@ Shift ::=
   | "it turns into the same question"
   | "it drifts back to the center"
   | "it closes on the same zero"
+  | "it resolves to a major seventh"
+  | "it gets stamped with yesterday's date"
+  | "it turns left at the flashing light"
+  | "it arrives with an extra thermos of tea"
 ;
 
 Mode5 ::=
@@ -355,6 +415,10 @@ Tool ::=
   | "The filter"
   | "The pointer"
   | "The metronome"
+  | "The breathalyzer"
+  | "The fever chart"
+  | "The chord sheet"
+  | "The official decree"
 ;
 
 Reversal ::=
@@ -378,6 +442,10 @@ Reversal ::=
   | "sifts the noise out of the silence"
   | "points back at the hand holding the mouse"
   | "sets the tempo for the heartbeat"
+  | "asks the officer how the night shift feels"
+  | "tells the doctor to get some sleep"
+  | "improvises a solo over the sheet music"
+  | "asks the minister what the law actually means"
 ;
 
 Mode6 ::=
@@ -405,6 +473,10 @@ Trigger ::=
   | "A comment gets deleted from line one"
   | "One drop hits the empty sink"
   | "The mouse moves a single pixel left"
+  | "A bassist plucks an open E string"
+  | "An ambulance parks two houses down"
+  | "A foreigner asks for directions in fluent German"
+  | "A German corrects a timetable by three minutes"
 ;
 
 Overreaction ::=
@@ -428,6 +500,10 @@ Overreaction ::=
   | "the tide reverses in the teacup"
   | "the scheduler postpones Tuesday"
   | "the checksum demands a recount"
+  | "parliament forms an emergency subcommittee"
+  | "the whole street clears a lane with applause"
+  | "the entire subway car hums the bassline"
+  | "the registry office prints a commemorative certificate"
 ;
 
 Mode7 ::=
@@ -455,6 +531,10 @@ Condition ::=
   | "the log file contains only truth"
   | "the key turns without a lock"
   | "the simulation finishes early"
+  | "the siren stops right outside the ward"
+  | "a government announces a short form"
+  | "a musician plays the exact same note twice"
+  | "a newcomer knows every shortcut in town"
 ;
 
 Paradox ::=
@@ -478,6 +558,10 @@ Paradox ::=
   | "nobody believes a single line of it"
   | "the door opens from the inside out"
   | "it restarts just to double-check"
+  | "the emergency call is about a quiet hallway"
+  | "the form requires proof that you filled it out"
+  | "the local still sounds like a foreign accent"
+  | "the German warning ends with 'vielleicht'"
 ;
 
 Mode8 ::=
@@ -505,6 +589,10 @@ Observer ::=
   | "The packet sniffer"
   | "The plumb line"
   | "The thermal camera"
+  | "The hospital monitor"
+  | "The police radar"
+  | "The studio tuner"
+  | "The census ledger"
 ;
 
 Phenomenon ::=
@@ -528,6 +616,10 @@ Phenomenon ::=
   | "a half-open socket"
   | "the dust on a closed lid"
   | "an asymptote approaching zero"
+  | "an ambulance idling at a red light"
+  | "a drummer counting in five-four"
+  | "a government press conference"
+  | "a newcomer unpacking two boxes"
 ;
 
 Result ::=
@@ -551,6 +643,10 @@ Result ::=
   | "a flatline that occasionally blinks"
   | "nine-tenths of a miracle"
   | "the square root of a sigh"
+  | "440 hertz with a hint of espresso"
+  | "a calm pulse and a loud opinion"
+  | "zero kilometers per hour in first gear"
+  | "sixteen pages of calm clarification"
 ;
 
 Mode9 ::=
@@ -578,6 +674,10 @@ Moment ::=
   | "the threshold of convergence"
   | "the fading tail of an echo"
   | "the instant before the prompt returns"
+  | "the shift change at the hospital"
+  | "the last tram back to the depot"
+  | "the quiet hour before the ministry opens"
+  | "the end of a late-night jam session"
 ;
 
 Subject ::=
@@ -601,6 +701,10 @@ Subject ::=
   | "the static charge"
   | "the index finger"
   | "the open bracket"
+  | "the duty officer"
+  | "the hospital pharmacist"
+  | "the jazz saxophonist"
+  | "the foreign correspondent"
 ;
 
 QuietAct ::=
@@ -624,6 +728,10 @@ QuietAct ::=
   | "tucks a comma under"
   | "listens closely to"
   | "nods once at"
+  | "pours lukewarm tea for"
+  | "checks the pulse of"
+  | "tunes a spare string for"
+  | "translates a joke for"
 ;
 
 Detail ::=
@@ -647,6 +755,10 @@ Detail ::=
   | "the space after the final period"
   | "a dream about linear time"
   | "the stillness before Enter"
+  | "the blue light reflecting on wet asphalt"
+  | "a hospital curtain stirring in a draft"
+  | "a guitar case resting by the radiator"
+  | "a German dictionary dog-eared at 'Ordnung'"
 ;
 
 Mode10 ::=
@@ -674,6 +786,10 @@ Expected ::=
   | "dropping the packet"
   | "clearing the screen"
   | "ending the recursion"
+  | "writing a parking fine"
+  | "admitting a patient"
+  | "passing a new bill"
+  | "playing the bridge"
 ;
 
 Entity ::=
@@ -697,6 +813,10 @@ Entity ::=
   | "the synthesizer"
   | "the hash table"
   | "the night shift"
+  | "the police inspector"
+  | "the government spokesperson"
+  | "the ambulance crew"
+  | "the touring cellist"
 ;
 
 Twist ::=
@@ -720,6 +840,10 @@ Twist ::=
   | "sends a thank-you packet to nobody"
   | "balances a spoon on the nose of the curve"
   | "goes to sleep with one eye on the clock"
+  | "gives the stray cat a safety vest"
+  | "prescribes twenty minutes of walking in the rain"
+  | "turns the press briefing into a folk song"
+  | "greets the newcomer like an old school friend"
 ;
 
 
